@@ -5,7 +5,6 @@ The **Markwise** module is intended to work with standard Markdown, and as such,
 ## Widgets
 * **Widget**: The base class for all other widgets
 * **Text**: Widget for writing styled text (supports bold, italic, and strikeout)
-* **RawText**: Widget for writing non-styled, raw text
 * **Heading (or Header)**: Widget for creating headers of level 1 to 6
 * **Link**: Widget for creating custom hyperlinks
 * **BlockQuote**: Widget for creating quotes
